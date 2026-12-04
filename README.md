@@ -45,6 +45,6 @@ Last Updated: Friday, December 4th, 2026, 11:55:21 AM
 
 I'm always open to networking and professional opportunities. Feel free to reach out:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santiago-le%C3%B3n-cadena-153514255/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santiagoleondev/)
 
 ---
